@@ -1,0 +1,236 @@
+/* ==========================
+   GLOBAL
+   ========================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 2rem;
+    background: #f3f3f3;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* ==========================
+   DECK
+   ========================== */
+
+.deck {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(6rem, 1fr));
+    gap: 1rem;
+
+    max-width: 80rem;
+    margin: auto;
+}
+
+/* ==========================
+   CARD
+   ========================== */
+
+.card {
+
+    position: relative;
+
+    aspect-ratio: 5 / 7;
+
+    background: white;
+
+    border: 1px solid #222;
+
+    border-radius: .45rem;
+
+    box-shadow:
+        0 .15rem .30rem rgba(0,0,0,.18);
+
+    overflow: hidden;
+
+}
+
+/* ==========================
+   SUIT COLORS
+   ========================== */
+
+.spade,
+.club{
+    color:#111;
+}
+
+.heart,
+.diamond{
+    color:#c40000;
+}
+
+/* ==========================
+   CORNERS
+   ========================== */
+
+.corner{
+
+    position:absolute;
+
+    font-weight:bold;
+
+    font-size:.90rem;
+
+    line-height:.90;
+
+    text-align:center;
+
+}
+
+.top{
+
+    top:.35rem;
+
+    left:.35rem;
+
+}
+
+.bottom{
+
+    bottom:.35rem;
+
+    right:.35rem;
+
+    transform:rotate(180deg);
+
+}
+
+/* ==========================
+   CENTER AREA
+   ========================== */
+
+.center{
+
+    position:absolute;
+
+    inset:14% 13%;
+	inset:20% 20%;
+	inset:16% 14%;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+	grid-template-columns: 1fr 0.6fr 1fr;
+
+    grid-template-rows:repeat(7,1fr);
+
+    justify-items:center;
+
+    align-items:center;
+}
+
+}
+
+/* ==========================
+   PIPS
+   ========================== */
+
+.pip{
+    line-height:1;
+}
+
+/* upside down pips */
+
+.up{
+    transform:rotate(180deg);
+}
+
+/* ==========================
+   FACE CARDS
+   ========================== */
+
+.face{
+    grid-column:2;
+    grid-row:4;
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.rank-2 .pip,
+.rank-3 .pip,
+.rank-4 .pip,
+.rank-5 .pip,
+.rank-6 .pip,
+.rank-7 .pip,
+.rank-8 .pip,
+.rank-9 .pip,
+.rank-10 .pip{
+    font-size: 2.00rem;
+}
+
+.rank-face{
+    font-size:3.8rem;
+}
+
+/* ==========================
+   ROWS
+   ========================== */
+
+.r1{grid-row:1;}
+.r2{grid-row:2;}
+.r3{grid-row:3;}
+.r4{grid-row:4;}
+.r5{grid-row:5;}
+.r6{grid-row:6;}
+.r7{grid-row:7;}
+
+/* ==========================
+   COLUMNS
+   ========================== */
+
+.c1{grid-column:1;}
+.c2{grid-column:2;}
+.c3{grid-column:3;}
+
+/* Modification to rows of individual cards */
+.rank-2 .r1 { transform: translateY(-50%); }
+.rank-2 .r7 { transform:  rotate(180deg) translateY(-50%); }
+
+.rank-3 .r1 { transform: translateY(-50%); }
+.rank-3 .r4 { transform: translateY(-30%); }
+.rank-3 .r7 { transform: rotate(180deg) translateY(10%); }
+
+.rank-4 .r1 { transform: translateY(-50%); }
+.rank-4 .r7 { transform: rotate(180deg) translateY(-50%); }
+
+.rank-5 .r1 { transform: translateY(-50%); }
+.rank-5 .r4 { transform: translateY(-30%); }
+.rank-5 .r7 { transform: rotate(180deg) translateY(-5%); }
+
+.rank-6 .r1 { transform: translateY(-50%); }
+.rank-6 .r4 { transform: translateY(-30%); }
+.rank-6 .r7 { transform: rotate(180deg) translateY(-5%); }
+
+.rank-7 .r1 { transform: translateY(-50%); }
+.rank-7 .r2 { transform: translateY(-90%); }
+.rank-7 .r4 { transform: translateY(-130%); }
+.rank-7 .r7 { transform: rotate(180deg) translateY(95%); }
+
+.rank-8 .r1 { transform: translateY(-50%); }
+.rank-8 .r2 { transform: translateY(-90%); }
+.rank-8 .r4 { transform: translateY(-135%); }
+.rank-8 .r6 { transform: rotate(180deg) translateY(160%); }
+.rank-8 .r7 { transform: rotate(180deg) translateY(195%); }
+
+.rank-9 .r1 { transform: translateY(-50%); }
+.rank-9 .r2 { transform: translateY(-75%); }
+.rank-9 .r4 { transform: translateY(-135%); }
+.rank-9 .r6 { transform: rotate(180deg) translateY(180%); }
+.rank-9 .r7 { transform: rotate(180deg) translateY(195%); }
+
+
+.rank-10 .r1 { transform: translateY(-50%); }
+.rank-10 .r2 { transform: translateY(-110%); }
+.rank-10 .r3 { transform: translateY(-175%); }
+.rank-10 .r5 { transform: rotate(180deg) translateY(185%); }
+.rank-10 .r6 { transform: rotate(180deg) translateY(255%); }
+.rank-10 .r7 { transform: rotate(180deg) translateY(295%); }
