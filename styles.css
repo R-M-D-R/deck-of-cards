@@ -197,7 +197,7 @@ h1 {
 
 .rank-3 .r1 { transform: translateY(-50%); }
 .rank-3 .r4 { transform: translateY(-30%); }
-.rank-3 .r7 { transform: rotate(180deg) translateY(10%); }
+.rank-3 .r7 { transform: rotate(180deg) translateY(0%); }
 
 .rank-4 .r1 { transform: translateY(-50%); }
 .rank-4 .r7 { transform: rotate(180deg) translateY(-50%); }
